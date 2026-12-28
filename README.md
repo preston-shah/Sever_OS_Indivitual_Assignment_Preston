@@ -12,5 +12,5 @@ The following laboratory exercises were completed previously and are being submi
 | Lab | Assignment | Status | Document |
 |---|---|---|---|
 | Lab 13 | Firewall and Server Security | First Submission
-| Lab 11 | Reading and Reasoning About Cron | First Submission
+| Lab 11 | Reading and Reasoning About Cron | First Submission| https://github.com/preston-shah/Sever_OS_Indivitual_Assignment_Preston/blob/main/Lab11_cron_6705142025_REAL.pdf
  
